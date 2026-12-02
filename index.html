@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101118">
+  <meta name="description" content="Velvet — демонстрационный сайт мастерской по перетяжке мягкой мебели.">
+  <title>Velvet — Перетяжка мебели</title>
+  <link rel="preload" href="golos-text.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css?v=coffee-objects-v2">
+  <script src="app.js" defer></script>
+  <meta name="robots" content="noindex, nofollow">
+  <style>.hero-name{font-size:min(20.8vw,43svh,26rem)}</style>
+</head>
+<body>
+  <a class="skip" href="#services">К услугам</a>
+  <header class="top" id="top">
+    <a class="brand" href="#top" aria-label="Velvet, главная"><i></i>Velvet<span>Перетяжка мебели</span></a>
+    <nav aria-label="Навигация">
+      <a href="#services">Услуги</a><a href="#about">О сервисе</a><a href="#team">Мастера</a><a href="#location">Контакты</a>
+    </nav>
+    <a class="button top-cta" href="#booking">Оставить заявку</a>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Перетяжка мебели Velvet">
+      <div class="hero-sticky">
+        <div class="hero-scene">
+          <div class="hero-topline"><span>Перетяжка и ремонт мягкой мебели</span><span>Демоверсия</span></div>
+          <div class="hero-name" aria-hidden="true">VELVET</div>
+          <span class="part part-mirror dental-object" aria-hidden="true"></span>
+          <span class="part part-aligner dental-object" aria-hidden="true"></span>
+          <span class="part part-handpiece dental-object" aria-hidden="true"></span>
+          <span class="part part-crown dental-object" aria-hidden="true"></span>
+          <div class="hero-message">
+            <h1 data-editable="headline">Новая обивка.<br>Любимая мебель.</h1>
+            <a class="button light" href="#services">Смотреть услуги</a>
+          </div>
+          <div class="hero-bottomline"><a href="#services"><b>↓</b> Услуги и цены</a><span>Перетяжка · Обивка · Ремонт</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section catalog" id="services">
+      <div class="wrap">
+        <div class="section-head">
+          <div><p class="eyebrow">Услуги и цены</p><h2>Что нужно<br><em>вашей мебели?</em></h2></div>
+          <p>Выберите направление, чтобы посмотреть работы и понять, с чего начинается ремонт.</p>
+        </div>
+        <div class="catalog-tabs" id="categories" role="group" aria-label="Направления сервиса"></div>
+        <div class="catalog-layout">
+          <div class="dial">
+            <div class="dial-ring" aria-hidden="true"></div>
+            <div class="dial-list" id="service-list" role="group" aria-label="Услуги"></div>
+            <div class="dial-controls">
+              <button class="round" id="prev-service" type="button" aria-label="Предыдущая услуга">↑</button>
+              <span id="dial-counter"></span>
+              <button class="round" id="next-service" type="button" aria-label="Следующая услуга">↓</button>
+            </div>
+          </div>
+          <article class="service-detail" id="service-detail" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="wrap split">
+          <div><p class="eyebrow">О сервисе</p><h2>Сначала оценим<br><em>состояние.</em></h2><a class="text-link" href="#team">Познакомиться с мастерами</a></div>
+        <div>
+          <p class="about-intro" data-editable="about">Сначала осматриваем обивку, наполнитель и каркас. Затем обсуждаем, что заменить и что можно сохранить.</p>
+          <div class="principle"><strong>Показываем, что нашли</strong><p>Показываем изношенные участки и объясняем, какие детали требуют ремонта.</p></div>
+          <div class="principle"><strong>Согласовываем смету</strong><p>Согласовываем ткань, объём работ и порядок расчёта до начала ремонта.</p></div>
+          <div class="principle"><strong>Рассказываем, что дальше</strong><p>После перетяжки объясняем, как ухаживать за выбранной обивкой.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section documents" id="documents" aria-labelledby="certificates-title">
+      <div class="wrap">
+        <div class="section-head"><div><h2 id="certificates-title">Наши <em>сертификаты.</em></h2></div><p>Здесь размещаются документы о квалификации и обучении мастеров. В демоверсии показаны места для реальных сканов.</p></div>
+        <div class="doc-grid">
+          <figure class="doc-card"><div class="doc-paper" aria-hidden="true"></div><figcaption>Сертификат мастера</figcaption></figure>
+          <figure class="doc-card"><div class="doc-paper" aria-hidden="true"></div><figcaption>Свидетельство об обучении</figcaption></figure>
+          <figure class="doc-card"><div class="doc-paper" aria-hidden="true"></div><figcaption>Допуски и квалификация</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section team" id="team">
+      <div class="wrap">
+        <div class="section-head"><div><p class="eyebrow">Команда</p><h2>Кому доверить<br><em>мебель?</em></h2></div><p>Выберите мастера по специализации. Его имя появится в заявке.</p></div>
+        <div class="team-grid" id="team-grid"></div>
+      </div>
+    </section>
+
+    <section class="section location" id="location">
+      <div class="wrap split location-layout">
+        <div><p class="eyebrow">Как добраться</p><h2>Как найти<br><em>мастерскую.</em></h2>
+          <address>Демонстрационный адрес<br>Мастерской проезд, 12</address>
+          <p>Часы работы уточняются у мастерской.</p>
+          <button class="text-link" id="route" type="button" aria-expanded="false" aria-controls="route-info">Показать схему заезда</button>
+          <p id="route-info" hidden>На схеме отмечен заезд в мастерскую с Мастерского проезда.</p>
+          <p class="muted">Вымышленный адрес для демонстрации.</p>
+        </div>
+        <div class="map" role="img" aria-label="Демонстрационная схема заезда в мастерскую">
+          <div class="map-block b1"></div><div class="map-block b2"></div><div class="map-block b3"></div><div class="map-block b4"></div>
+          <div class="map-street s1"></div><div class="map-street s2"></div><div class="map-street s3"></div>
+          <div class="map-path"></div><span class="map-label">Мастерской проезд</span><div class="map-pin"><i></i><span>Бокс · Velvet</span></div>
+          <span class="map-caption">Схема заезда</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section booking" id="booking">
+      <div class="wrap split">
+        <div><p class="eyebrow">Заявка в мастерскую</p><h2>Начнём<br><em>с оценки.</em></h2><p>Оставьте контакты, выберите задачу или коротко опишите, какую мебель нужно обновить.</p><p class="muted">Вводите вымышленные данные. Это демонстрационная форма.</p></div>
+        <form id="booking-form">
+          <h3>Оставить заявку</h3>
+          <div class="selected-specialist" id="chosen-master" hidden><span></span><button type="button" class="text-link" id="remove-master">Убрать</button></div>
+          <div class="form-grid">
+            <label><span>Ваше имя</span><input name="name" required maxlength="80" placeholder="Как к вам обращаться?" autocomplete="off"></label>
+            <label><span>Телефон</span><input name="phone" type="tel" required maxlength="24" placeholder="+7 900 000-00-00" autocomplete="off" inputmode="tel"></label>
+            <label><span>Услуга</span><select name="service" id="booking-service"></select></label>
+            <label><span>Удобная дата <small>по желанию</small></span><input type="date" name="date" id="booking-date"></label>
+            <label class="full"><span>Что нужно отремонтировать <small>по желанию</small></span><textarea name="note" rows="2" maxlength="300" placeholder="Например, перетянуть угловой диван"></textarea></label>
+          </div>
+          <label class="check"><input type="checkbox" required><span>Согласен на сохранение тестовой заявки в этом браузере.</span></label>
+          <button class="button dark" type="submit">Оставить заявку</button>
+          <p class="form-help">Выбранная дата служит пожеланием. Заявка появляется в демо-админке.</p>
+          <div id="booking-status" role="status"></div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section faq" id="faq">
+      <div class="wrap split">
+        <div><p class="eyebrow">Частые вопросы</p><h2>До первого<br><em>визита.</em></h2><a class="text-link" href="#booking">Перейти к записи</a></div>
+        <div class="faq-list">
+          <details><summary>Что сообщить для оценки?</summary><p>Укажите тип и размер мебели, опишите повреждения. Для точной оценки мастер может попросить фотографии.</p></details>
+          <details><summary>Что выбрать, если не знаю причину поломки?</summary><p>Выберите «Нужна консультация». Мастер уточнит состояние мебели и подскажет, с чего начать.</p></details>
+          <details><summary>Почему цены указаны «от»?</summary><p>Итог зависит от размера мебели, выбранной ткани и состояния каркаса. Цены в демоверсии показаны для структуры каталога.</p></details>
+          <details><summary>Можно привезти мебель самостоятельно?</summary><p>Способ доставки и возможность выезда уточняются у мастерской.</p></details>
+          <details><summary>Можно выбрать конкретного мастера?</summary><p>Да. Нажмите «Записаться» в карточке мастера — его имя появится в форме.</p></details>
+          <details><summary>Форма сразу подтверждает визит?</summary><p>Нет. В демоверсии заявка сохраняется только в браузере. Реальное время подтверждает мастерская.</p></details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#top"><i></i>Velvet<span>Перетяжка мебели</span></a>
+      <p>Неофициальный демонстрационный прототип. Цены, адрес и карточки мастеров приведены для примера.</p>
+      <button class="button footer-button" id="open-admin" type="button">Демо-админка</button>
+    </div>
+  </footer>
+
+  <dialog class="admin-dialog" id="admin" aria-labelledby="admin-title">
+    <div class="admin-shell">
+      <aside>
+        <p class="brand"><i></i>Velvet</p>
+        <p class="muted">Демо-админка</p>
+        <div class="admin-tabs" id="admin-tabs" role="group" aria-label="Разделы админки">
+          <button type="button" data-tab="requests">Заявки</button>
+          <button type="button" data-tab="prices">Цены</button>
+          <button type="button" data-tab="masters">Мастера</button>
+          <button type="button" data-tab="site">Тексты сайта</button>
+        </div>
+        <form method="dialog"><button class="text-link" type="submit">Вернуться на сайт</button></form>
+      </aside>
+      <div class="admin-main">
+        <div class="admin-head"><h2 id="admin-title"></h2><form method="dialog"><button class="round" aria-label="Закрыть админку">×</button></form></div>
+        <p class="muted">Данные сохраняются в этом браузере.</p>
+        <div id="admin-content"></div><p id="admin-status" role="status"></p>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
